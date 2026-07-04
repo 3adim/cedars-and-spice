@@ -1,0 +1,20 @@
+# Cedars & Spice — Website
+
+Authentic Arabic Cuisine restaurant website.
+
+## Files
+- `index.html` — page structure and content
+- `style.css` — all styling (colors, layout, animations)
+- `script.js` — menu data, interactivity (search/filter/sort, reservation form, gallery, reviews, FAQ, dark mode, etc.)
+
+## How to use
+1. Unzip this folder.
+2. Open `index.html` directly in any browser to preview it, **or**
+3. Upload the whole folder to any web host (Netlify, Vercel, GitHub Pages, cPanel, etc.) — no build step or dependencies required.
+
+## To customize
+- **Menu items & prices:** edit the `MENU` object near the top of `script.js`.
+- **Colors:** edit the `:root` CSS variables at the top of `style.css` (`--emerald`, `--gold`, `--cream`, `--white`, `--charcoal`).
+- **Images:** the site currently uses styled placeholder blocks (icon + label) wherever a photo belongs. Replace the `.placeholder-img` `<div>` elements with real `<img src="...">` tags once you have professional photography — search for `placeholder-img` in `index.html` and `script.js`.
+- **Google Map:** replace the `.map-placeholder` block in `index.html` (Contact section) with your Google Maps embed `<iframe>`.
+- **Reservation form:** currently shows a success popup only (no backend). Connect it to your booking system or an email service by editing the submit handler in `script.js` (search for `reserveForm.addEventListener`).
